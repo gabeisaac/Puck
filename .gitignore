@@ -1,0 +1,8 @@
+.DS_Store
+build/
+build-device/
+build-release/
+DerivedData/
+xcuserdata/
+*.xcuserstate
+*.moved-aside

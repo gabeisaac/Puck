@@ -1,0 +1,390 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		PCK000000000000000000041 /* PhoneApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = PCK000000000000000000031 /* PhoneApp.swift */; };
+		PCK000000000000000000042 /* PhoneModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = PCK000000000000000000032 /* PhoneModel.swift */; };
+		PCK000000000000000000043 /* PhoneRootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = PCK000000000000000000033 /* PhoneRootView.swift */; };
+		PCK000000000000000000044 /* RemoteLink.swift in Sources */ = {isa = PBXBuildFile; fileRef = PCK000000000000000000034 /* RemoteLink.swift */; };
+		PCK000000000000000000045 /* AboutGuide.swift in Sources */ = {isa = PBXBuildFile; fileRef = PCK000000000000000000035 /* AboutGuide.swift */; };
+		PCK000000000000000000046 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = PCK000000000000000000036 /* Assets.xcassets */; };
+		PCK200000000000000000041 /* PuckMacApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = PCK200000000000000000031 /* PuckMacApp.swift */; };
+		PCK200000000000000000042 /* CompanionServer.swift in Sources */ = {isa = PBXBuildFile; fileRef = PCK200000000000000000032 /* CompanionServer.swift */; };
+		PCK200000000000000000043 /* MacInput.swift in Sources */ = {isa = PBXBuildFile; fileRef = PCK200000000000000000033 /* MacInput.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		PCK000000000000000000020 /* Puck.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Puck.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		PCK000000000000000000031 /* PhoneApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhoneApp.swift; sourceTree = "<group>"; };
+		PCK000000000000000000032 /* PhoneModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhoneModel.swift; sourceTree = "<group>"; };
+		PCK000000000000000000033 /* PhoneRootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhoneRootView.swift; sourceTree = "<group>"; };
+		PCK000000000000000000034 /* RemoteLink.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RemoteLink.swift; sourceTree = "<group>"; };
+		PCK000000000000000000035 /* AboutGuide.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AboutGuide.swift; sourceTree = "<group>"; };
+		PCK000000000000000000036 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		PCK000000000000000000037 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		PCK200000000000000000020 /* Puck.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Puck.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		PCK200000000000000000031 /* PuckMacApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PuckMacApp.swift; sourceTree = "<group>"; };
+		PCK200000000000000000032 /* CompanionServer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CompanionServer.swift; sourceTree = "<group>"; };
+		PCK200000000000000000033 /* MacInput.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MacInput.swift; sourceTree = "<group>"; };
+		PCK200000000000000000037 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		PCK000000000000000000007 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		PCK200000000000000000007 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		PCK000000000000000000010 = {
+			isa = PBXGroup;
+			children = (
+				PCK000000000000000000014 /* Sources */,
+				PCK000000000000000000018 /* Phone */,
+				PCK200000000000000000018 /* App */,
+				PCK000000000000000000016 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		PCK000000000000000000014 /* Sources */ = {
+			isa = PBXGroup;
+			children = (
+				PCK000000000000000000017 /* PuckPhone */,
+				PCK200000000000000000017 /* PuckMac */,
+			);
+			path = Sources;
+			sourceTree = "<group>";
+		};
+		PCK000000000000000000017 /* PuckPhone */ = {
+			isa = PBXGroup;
+			children = (
+				PCK000000000000000000031 /* PhoneApp.swift */,
+				PCK000000000000000000032 /* PhoneModel.swift */,
+				PCK000000000000000000033 /* PhoneRootView.swift */,
+				PCK000000000000000000034 /* RemoteLink.swift */,
+				PCK000000000000000000035 /* AboutGuide.swift */,
+			);
+			path = PuckPhone;
+			sourceTree = "<group>";
+		};
+		PCK200000000000000000017 /* PuckMac */ = {
+			isa = PBXGroup;
+			children = (
+				PCK200000000000000000031 /* PuckMacApp.swift */,
+				PCK200000000000000000032 /* CompanionServer.swift */,
+				PCK200000000000000000033 /* MacInput.swift */,
+			);
+			path = PuckMac;
+			sourceTree = "<group>";
+		};
+		PCK200000000000000000018 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				PCK200000000000000000037 /* Info.plist */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		PCK000000000000000000018 /* Phone */ = {
+			isa = PBXGroup;
+			children = (
+				PCK000000000000000000036 /* Assets.xcassets */,
+				PCK000000000000000000037 /* Info.plist */,
+			);
+			path = Phone;
+			sourceTree = "<group>";
+		};
+		PCK000000000000000000016 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				PCK000000000000000000020 /* Puck.app */,
+				PCK200000000000000000020 /* Puck.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		PCK000000000000000000002 /* PuckPhone */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = PCK00000000000000000000B /* Build configuration list for PBXNativeTarget "PuckPhone" */;
+			buildPhases = (
+				PCK000000000000000000006 /* Sources */,
+				PCK000000000000000000007 /* Frameworks */,
+				PCK000000000000000000008 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = PuckPhone;
+			productName = PuckPhone;
+			productReference = PCK000000000000000000020 /* Puck.app */;
+			productType = "com.apple.product-type.application";
+		};
+		PCK200000000000000000002 /* PuckMac */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = PCK20000000000000000000B /* Build configuration list for PBXNativeTarget "PuckMac" */;
+			buildPhases = (
+				PCK200000000000000000006 /* Sources */,
+				PCK200000000000000000007 /* Frameworks */,
+				PCK200000000000000000008 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = PuckMac;
+			productName = PuckMac;
+			productReference = PCK200000000000000000020 /* Puck.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		PCK000000000000000000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastUpgradeCheck = 1600;
+			};
+			buildConfigurationList = PCK00000000000000000000A /* Build configuration list for PBXProject "Puck" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = PCK000000000000000000010;
+			productRefGroup = PCK000000000000000000016 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				PCK000000000000000000002 /* PuckPhone */,
+				PCK200000000000000000002 /* PuckMac */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		PCK000000000000000000008 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				PCK000000000000000000046 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		PCK200000000000000000008 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		PCK000000000000000000006 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				PCK000000000000000000041 /* PhoneApp.swift in Sources */,
+				PCK000000000000000000042 /* PhoneModel.swift in Sources */,
+				PCK000000000000000000043 /* PhoneRootView.swift in Sources */,
+				PCK000000000000000000044 /* RemoteLink.swift in Sources */,
+				PCK000000000000000000045 /* AboutGuide.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		PCK200000000000000000006 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				PCK200000000000000000041 /* PuckMacApp.swift in Sources */,
+				PCK200000000000000000042 /* CompanionServer.swift in Sources */,
+				PCK200000000000000000043 /* MacInput.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		PCK00000000000000000000C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		PCK00000000000000000000D /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		PCK00000000000000000000E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Manual;
+				CURRENT_PROJECT_VERSION = 5;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Phone/Info.plist;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0.4;
+				PRODUCT_BUNDLE_IDENTIFIER = com.gabeisaac.Puck.phone;
+				PRODUCT_NAME = Puck;
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		PCK00000000000000000000F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Manual;
+				CURRENT_PROJECT_VERSION = 5;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Phone/Info.plist;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0.4;
+				PRODUCT_BUNDLE_IDENTIFIER = com.gabeisaac.Puck.phone;
+				PRODUCT_NAME = Puck;
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		PCK20000000000000000000E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Manual;
+				CURRENT_PROJECT_VERSION = 5;
+				ENABLE_APP_SANDBOX = NO;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = App/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				MARKETING_VERSION = 1.0.4;
+				PRODUCT_BUNDLE_IDENTIFIER = com.gabeisaac.Puck;
+				PRODUCT_NAME = Puck;
+				SDKROOT = macosx;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		PCK20000000000000000000F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Manual;
+				CURRENT_PROJECT_VERSION = 5;
+				ENABLE_APP_SANDBOX = NO;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = App/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				MARKETING_VERSION = 1.0.4;
+				PRODUCT_BUNDLE_IDENTIFIER = com.gabeisaac.Puck;
+				PRODUCT_NAME = Puck;
+				SDKROOT = macosx;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		PCK00000000000000000000A /* Build configuration list for PBXProject "Puck" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				PCK00000000000000000000C /* Debug */,
+				PCK00000000000000000000D /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		PCK00000000000000000000B /* Build configuration list for PBXNativeTarget "PuckPhone" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				PCK00000000000000000000E /* Debug */,
+				PCK00000000000000000000F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		PCK20000000000000000000B /* Build configuration list for PBXNativeTarget "PuckMac" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				PCK20000000000000000000E /* Debug */,
+				PCK20000000000000000000F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = PCK000000000000000000001 /* Project object */;
+}
