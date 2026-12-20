@@ -23,6 +23,10 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
             self?.status.refresh()
         }
         CompanionServer.shared.start()
+        MacUpdater.shared.onChange = { [weak self] in
+            self?.status.refresh()
+        }
+        MacUpdater.shared.start()
         if !AXIsProcessTrusted() {
             promptForControl()
         }
@@ -117,6 +121,13 @@ final class StatusMenu: NSObject, NSMenuDelegate {
         }
 
         menu.addItem(.separator())
+        if MacUpdater.shared.installing {
+            let updating = NSMenuItem(title: "Installing…", action: nil, keyEquivalent: "")
+            updating.isEnabled = false
+            menu.addItem(updating)
+        } else if let offer = MacUpdater.shared.offer {
+            menu.addItem(item("Update to \(offer.version)", action: #selector(installUpdate)))
+        }
         if !AXIsProcessTrusted() {
             menu.addItem(item("Allow Puck to control this Mac", action: #selector(allowControl)))
         }
@@ -142,6 +153,10 @@ final class StatusMenu: NSObject, NSMenuDelegate {
     @objc private func copyAddress(_ sender: NSMenuItem) {
         guard let address = sender.representedObject as? String else { return }
         copy(address)
+    }
+
+    @objc private func installUpdate() {
+        MacUpdater.shared.confirmAndInstall()
     }
 
     @objc private func allowControl() {

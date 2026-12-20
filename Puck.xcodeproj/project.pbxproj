@@ -16,6 +16,7 @@
 		PCK200000000000000000041 /* PuckMacApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = PCK200000000000000000031 /* PuckMacApp.swift */; };
 		PCK200000000000000000042 /* CompanionServer.swift in Sources */ = {isa = PBXBuildFile; fileRef = PCK200000000000000000032 /* CompanionServer.swift */; };
 		PCK200000000000000000043 /* MacInput.swift in Sources */ = {isa = PBXBuildFile; fileRef = PCK200000000000000000033 /* MacInput.swift */; };
+		PCK200000000000000000044 /* MacUpdater.swift in Sources */ = {isa = PBXBuildFile; fileRef = PCK200000000000000000034 /* MacUpdater.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -31,6 +32,7 @@
 		PCK200000000000000000031 /* PuckMacApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PuckMacApp.swift; sourceTree = "<group>"; };
 		PCK200000000000000000032 /* CompanionServer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CompanionServer.swift; sourceTree = "<group>"; };
 		PCK200000000000000000033 /* MacInput.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MacInput.swift; sourceTree = "<group>"; };
+		PCK200000000000000000034 /* MacUpdater.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MacUpdater.swift; sourceTree = "<group>"; };
 		PCK200000000000000000037 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
@@ -89,6 +91,7 @@
 				PCK200000000000000000031 /* PuckMacApp.swift */,
 				PCK200000000000000000032 /* CompanionServer.swift */,
 				PCK200000000000000000033 /* MacInput.swift */,
+				PCK200000000000000000034 /* MacUpdater.swift */,
 			);
 			path = PuckMac;
 			sourceTree = "<group>";
@@ -222,6 +225,7 @@
 				PCK200000000000000000041 /* PuckMacApp.swift in Sources */,
 				PCK200000000000000000042 /* CompanionServer.swift in Sources */,
 				PCK200000000000000000043 /* MacInput.swift in Sources */,
+				PCK200000000000000000044 /* MacUpdater.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -313,7 +317,7 @@
 			buildSettings = {
 				CODE_SIGN_IDENTITY = "-";
 				CODE_SIGN_STYLE = Manual;
-				CURRENT_PROJECT_VERSION = 5;
+				CURRENT_PROJECT_VERSION = 6;
 				ENABLE_APP_SANDBOX = NO;
 				GENERATE_INFOPLIST_FILE = NO;
 				INFOPLIST_FILE = App/Info.plist;
@@ -322,7 +326,7 @@
 					"@executable_path/../Frameworks",
 				);
 				MACOSX_DEPLOYMENT_TARGET = 13.0;
-				MARKETING_VERSION = 1.0.4;
+				MARKETING_VERSION = 1.0.5;
 				PRODUCT_BUNDLE_IDENTIFIER = com.gabeisaac.Puck;
 				PRODUCT_NAME = Puck;
 				SDKROOT = macosx;
@@ -336,7 +340,7 @@
 			buildSettings = {
 				CODE_SIGN_IDENTITY = "-";
 				CODE_SIGN_STYLE = Manual;
-				CURRENT_PROJECT_VERSION = 5;
+				CURRENT_PROJECT_VERSION = 6;
 				ENABLE_APP_SANDBOX = NO;
 				GENERATE_INFOPLIST_FILE = NO;
 				INFOPLIST_FILE = App/Info.plist;
@@ -345,7 +349,7 @@
 					"@executable_path/../Frameworks",
 				);
 				MACOSX_DEPLOYMENT_TARGET = 13.0;
-				MARKETING_VERSION = 1.0.4;
+				MARKETING_VERSION = 1.0.5;
 				PRODUCT_BUNDLE_IDENTIFIER = com.gabeisaac.Puck;
 				PRODUCT_NAME = Puck;
 				SDKROOT = macosx;
